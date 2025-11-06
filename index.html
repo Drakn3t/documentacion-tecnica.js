@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <nav id="navbar">
+        <header>JavaScript Docs</header>
+        <a class="nav-link" href="#Introducción_a_JavaScript">Introducción a JavaScript</a>
+        <a class="nav-link" href="#Variables_y_Tipos_de_Datos">Variables y Tipos de Datos</a>
+        <a class="nav-link" href="#Funciones_en_JavaScript">Funciones en JavaScript</a>
+        <a class="nav-link" href="#Estructuras_de_Control">Estructuras de Control</a>
+        <a class="nav-link" href="#Objetos_y_Arrays">Objetos y Arrays</a>
+        <a class="nav-link" href="#DOM_Manipulation">DOM Manipulation</a>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introducción_a_JavaScript">
+            <header>Introducción a JavaScript</header>
+            <p>JavaScript es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. Se define como
+                orientado a objetos, basado en prototipos, imperativo, débilmente tipado y dinámico.</p>
+            <p>Es uno de los lenguajes más populares del mundo y es fundamental para el desarrollo web moderno.
+                JavaScript permite crear páginas web interactivas y dinámicas, mejorando significativamente la
+                experiencia del usuario.</p>
+            <p>Originalmente fue desarrollado por Brendan Eich en Netscape en 1995. Desde entonces, ha evolucionado
+                enormemente y ahora se utiliza tanto en el frontend como en el backend con tecnologías como Node.js.</p>
+            <ul>
+                <li>Lenguaje interpretado que se ejecuta en el navegador</li>
+                <li>Sintaxis flexible y fácil de aprender</li>
+                <li>Amplio ecosistema de librerías y frameworks</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Variables_y_Tipos_de_Datos">
+            <header>Variables y Tipos de Datos</header>
+            <p>En JavaScript, las variables son contenedores para almacenar valores de datos. Puedes declarar variables
+                usando <code>var</code>, <code>let</code> o <code>const</code>.</p>
+            <p>La palabra clave <code>let</code> permite declarar variables con alcance de bloque, mientras que
+                <code>const</code> se utiliza para declarar constantes que no pueden ser reasignadas.</p>
+            <p>JavaScript es un lenguaje débilmente tipado, lo que significa que no necesitas especificar el tipo de
+                dato al declarar una variable. Los principales tipos de datos son: Number, String, Boolean, Undefined,
+                Null, Symbol y Object.</p>
+            <p>Los tipos primitivos son inmutables, mientras que los objetos son mutables y se pasan por referencia.</p>
+            <code>let nombre = "Juan";</code>
+            <code>const edad = 25;</code>
+            <ul>
+                <li>String: cadenas de texto entre comillas</li>
+                <li>Number: valores numéricos enteros o decimales</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Funciones_en_JavaScript">
+            <header>Funciones en JavaScript</header>
+            <p>Las funciones son bloques de código diseñados para realizar una tarea particular. En JavaScript, las
+                funciones son objetos de primera clase, lo que significa que pueden ser asignadas a variables, pasadas
+                como argumentos y retornadas desde otras funciones.</p>
+            <p>Puedes declarar funciones de varias maneras: mediante declaración de función, expresión de función, o
+                funciones flecha introducidas en ES6.</p>
+            <code>function saludar() { return "Hola"; }</code>
+            <code>const suma = (a, b) => a + b;</code>
+            <p>Las funciones flecha proporcionan una sintaxis más concisa y tienen un comportamiento especial con
+                respecto al contexto <code>this</code>.</p>
+            <ul>
+                <li>Las funciones pueden recibir parámetros</li>
+                <li>Pueden retornar valores usando la palabra clave return</li>
+                <li>Las funciones flecha tienen un this léxico</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Estructuras_de_Control">
+            <header>Estructuras de Control</header>
+            <p>Las estructuras de control permiten dirigir el flujo de ejecución del programa. JavaScript incluye
+                condicionales como if-else y switch, así como bucles como for, while y do-while.</p>
+            <p>Los condicionales evalúan expresiones booleanas para determinar qué bloque de código ejecutar. El
+                operador ternario ofrece una forma concisa de escribir condicionales simples.</p>
+            <p>Los bucles permiten ejecutar un bloque de código repetidamente. El bucle <code>for</code> es ideal cuando
+                conoces el número de iteraciones, mientras que <code>while</code> es mejor para condiciones dinámicas.
+            </p>
+            <code>if (condicion) { // código }</code>
+            <ul>
+                <li>if-else para decisiones binarias</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Objetos_y_Arrays">
+            <header>Objetos y Arrays</header>
+            <p>Los objetos en JavaScript son colecciones de pares clave-valor. Son la base de la programación orientada
+                a objetos en JavaScript y permiten agrupar datos relacionados junto con funcionalidades.</p>
+            <p>Los arrays son objetos especiales que almacenan colecciones ordenadas de elementos. Tienen métodos
+                incorporados muy útiles como map, filter, reduce, forEach, entre otros.</p>
+            <p>Tanto los objetos como los arrays son tipos de referencia, lo que significa que cuando los asignas a una
+                variable, estás asignando una referencia a la ubicación en memoria, no una copia del valor.</p>
+            <code>const persona = { nombre: "Ana", edad: 30 };</code>
+            <ul>
+                <li>Los objetos se definen con llaves y contienen propiedades</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="DOM_Manipulation">
+            <header>DOM Manipulation</header>
+            <p>El DOM (Document Object Model) es una interfaz de programación que representa la estructura de un
+                documento HTML como un árbol de objetos. JavaScript puede acceder y modificar el DOM para crear páginas
+                web dinámicas e interactivas.</p>
+            <p>Puedes seleccionar elementos del DOM usando métodos como <code>getElementById</code>,
+                <code>querySelector</code>, o <code>getElementsByClassName</code>. Una vez seleccionados, puedes
+                modificar sus propiedades, atributos, estilos y contenido.</p>
+            <p>La manipulación del DOM es fundamental para crear aplicaciones web interactivas. Permite responder a
+                eventos del usuario, actualizar contenido dinámicamente y crear experiencias ricas sin recargar la
+                página.</p>
+            <code>document.querySelector('.clase')</code>
+        </section>
+        <div class="footer">
+        <footer>
+            <p>Documentación creada para fines educativos.</p>
+            <p>&copy; 2024 <a href="https://github.com/Drakn3t">Drakn3t Inc. </a> todos los derechos reservados</p>
+        </footer>
+        </div>   
+    </main>
+                       
+</body>
+
+</html>
